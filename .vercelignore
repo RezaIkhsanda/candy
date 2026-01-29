@@ -1,0 +1,31 @@
+# Dependencies
+/vendor
+/node_modules
+
+# Laravel specific
+/storage/*.key
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# IDE
+/.idea
+/.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+/coverage
+/.phpunit.cache
+
+# Build files (not needed for PHP)
+/public/build
+/public/hot
